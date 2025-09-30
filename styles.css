@@ -1,0 +1,33 @@
+body {
+     background-color:#f0b1ba;
+     color:maroon;
+     
+}
+    
+
+a {
+    color:blue;
+}
+
+main {
+       max-width: 600px ;
+       margin-left: auto;
+       margin-right: auto;
+
+      
+}
+
+h1{
+    font-family: "Homemade Apple", cursive, system-ui;
+    font-size: 72px;
+    font-weight: 600;
+    line-height: 95%;
+    letter-spacing: ;
+
+}
+h2{
+    background-color:chocolate;
+    color: aqua;
+    padding: 15px;
+    border-radius: 20px;
+}
